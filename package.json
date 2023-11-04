@@ -22,12 +22,12 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-app-rewired start",
-    "build": "react-app-rewired build",
+    "start": "node init && react-app-rewired start",
+    "build": "node init && react-app-rewired build",
     "test": "react-app-rewired test",
     "eject": "react-scripts eject",
     "pretest": "npx scrypt-cli compile",
-    "build:contract": "npx scrypt-cli compile",
+    "build:contract": "node init && npx scrypt-cli compile",
     "deploy:contract": "npx ts-node ./scripts/deploy.ts",
     "verify:contract": "npx scrypt-cli verify $(cat .scriptHash) ./src/contracts/ordinalMarketplace.ts",
     "genprivkey": "npx ts-node ./scripts/privateKey.ts"
